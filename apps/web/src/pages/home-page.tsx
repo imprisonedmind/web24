@@ -39,7 +39,7 @@ export function HomePage() {
     <section className="mb-8 flex flex-col gap-8">
       <section className="mt-0 sm:mt-8 flex flex-col justify-between gap-4 md:flex-row">
         <HeroImage
-          src="/images/profile/luke-boat-selfie.webp"
+          src="/images/profile/luke-mountain-selfie.jpg"
           alt="Luke Stephens"
         />
 
