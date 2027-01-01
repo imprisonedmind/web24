@@ -1,6 +1,8 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "web24",
+  "workers_dev": false,
+  "preview_urls": true,
   "main": "./apps/api/src/worker.ts",
   "compatibility_date": "2026-03-18",
   "compatibility_flags": ["nodejs_compat"],
